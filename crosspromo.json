@@ -144,6 +144,17 @@
       "icon": "https://lenasoftgame.github.io/promo/fuserow.png",
       "rating": 12,
       "live": false
+    },
+    {
+      "id": "mahjonggame",
+      "package": "com.lenasoft.mahjonggame",
+      "name": {
+        "ko": "마작 툇마루",
+        "en": "Mahjong Porch: Solitaire"
+      },
+      "icon": "https://lenasoftgame.github.io/promo/mahjonggame.png",
+      "rating": 12,
+      "live": false
     }
   ]
 }
