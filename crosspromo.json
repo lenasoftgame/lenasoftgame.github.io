@@ -1,0 +1,15 @@
+{ "ver": 2, "updated": "2026-12-10", "games": [
+  {"id": "brickgame", "package": "com.lenasoft.brickcrumble", "name": {"ko": "와르르 벽돌깨기", "en": "Brick Crumble"}, "rating": 12, "live": false},
+  {"id": "shurikengame", "package": "com.lenasoft.shurikengame", "name": {"ko": "스와이프 표창 던지기", "en": "Swipe Shuriken"}, "rating": 12, "live": false},
+  {"id": "hangfall", "package": "com.lenasoft.hangfall", "name": {"ko": "HANGFALL", "en": "HANGFALL"}, "rating": 12, "live": false},
+  {"id": "rollingspirits", "package": "com.lenasoft.rollingspirits", "name": {"ko": "Rolling Spirits", "en": "Rolling Spirits"}, "rating": 12, "live": false},
+  {"id": "beyondthedoor", "package": "com.lenasoft.beyondthedoor", "name": {"ko": "문 너머", "en": "Beyond the Door"}, "rating": 12, "live": false},
+  {"id": "dancecue", "package": "com.lenasoft.dancecue", "name": {"ko": "댄스큐", "en": "Dance Cue"}, "rating": 12, "live": false},
+  {"id": "arrowgame", "package": "com.lenasoft.arrowgame", "name": {"ko": "줄줄이", "en": "Arrow Tug: Knot Puzzle"}, "rating": 12, "live": false},
+  {"id": "charmgame", "package": "com.lenasoft.charmgame", "name": {"ko": "CharmGame", "en": "CharmGame"}, "rating": 12, "live": false},
+  {"id": "bellcourt", "package": "com.lenasoft.bellcourt", "name": {"ko": "Bell Court", "en": "Bell Court"}, "rating": 12, "live": false},
+  {"id": "clipdrop", "package": "com.lenasoft.clipdrop", "name": {"ko": "Clip Drop", "en": "Clip Drop"}, "rating": 12, "live": false},
+  {"id": "splashbolts", "package": "com.lenasoft.splashbolts", "name": {"ko": "풍덩 볼트", "en": "Splash Bolts"}, "rating": 12, "live": false},
+  {"id": "cairnrow", "package": "com.lenasoft.cairnrow", "name": {"ko": "돌탑", "en": "Cairn Row"}, "rating": 12, "live": false},
+  {"id": "fuserow", "package": "com.lenasoft.fuserow", "name": {"ko": "Fuse Row", "en": "Fuse Row"}, "rating": 12, "live": false}
+] }
