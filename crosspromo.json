@@ -102,13 +102,13 @@
       "live": false
     },
     {
-      "id": "clipdrop",
-      "package": "com.lenasoft.clipdrop",
+      "id": "clipfall",
+      "package": "com.lenasoft.clipfall",
       "name": {
-        "ko": "Clip Drop",
-        "en": "Clip Drop"
+        "ko": "딸깍 클립",
+        "en": "Clipfall: Ring Drop Puzzle"
       },
-      "icon": "https://lenasoftgame.github.io/promo/clipdrop.png",
+      "icon": "https://lenasoftgame.github.io/promo/clipfall.png",
       "rating": 12,
       "live": false
     },
