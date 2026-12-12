@@ -37,7 +37,7 @@
     },
     {
       "id": "rollingspirits",
-      "package": "com.lenasoft.rollingspirits",
+      "package": "kr.co.lenasoft.rollingspirits",
       "name": {
         "ko": "Rolling Spirits",
         "en": "Rolling Spirits"
@@ -48,7 +48,7 @@
     },
     {
       "id": "beyondthedoor",
-      "package": "com.lenasoft.beyondthedoor",
+      "package": "kr.co.lenasoft.beyondthedoor",
       "name": {
         "ko": "문 너머",
         "en": "Beyond the Door"
@@ -59,7 +59,7 @@
     },
     {
       "id": "dancecue",
-      "package": "com.lenasoft.dancecue",
+      "package": "kr.co.lenasoft.dancecue",
       "name": {
         "ko": "댄스큐",
         "en": "Dance Cue"
@@ -81,7 +81,7 @@
     },
     {
       "id": "charmgame",
-      "package": "com.lenasoft.charmgame",
+      "package": "kr.co.lenasoft.charmgame",
       "name": {
         "ko": "CharmGame",
         "en": "CharmGame"
@@ -92,7 +92,7 @@
     },
     {
       "id": "bellcourt",
-      "package": "com.lenasoft.bellcourt",
+      "package": "kr.co.lenasoft.bellcourt",
       "name": {
         "ko": "종소리 마당",
         "en": "Bell Court: Logic Puzzle"
@@ -103,7 +103,7 @@
     },
     {
       "id": "clipfall",
-      "package": "com.lenasoft.clipfall",
+      "package": "kr.co.lenasoft.clipfall",
       "name": {
         "ko": "딸깍 클립",
         "en": "Clipfall: Ring Drop Puzzle"
@@ -114,7 +114,7 @@
     },
     {
       "id": "splashbolts",
-      "package": "com.lenasoft.splashbolts",
+      "package": "kr.co.lenasoft.splashbolts",
       "name": {
         "ko": "풍덩 볼트",
         "en": "Splash Bolts"
@@ -125,7 +125,7 @@
     },
     {
       "id": "cairnrow",
-      "package": "com.lenasoft.cairnrow",
+      "package": "kr.co.lenasoft.cairnrow",
       "name": {
         "ko": "돌탑",
         "en": "Cairn Row"
@@ -136,7 +136,7 @@
     },
     {
       "id": "fuserow",
-      "package": "com.lenasoft.fuserow",
+      "package": "kr.co.lenasoft.fuserow",
       "name": {
         "ko": "Fuse Row",
         "en": "Fuse Row"
@@ -147,7 +147,7 @@
     },
     {
       "id": "mahjonggame",
-      "package": "com.lenasoft.mahjonggame",
+      "package": "kr.co.lenasoft.mahjonggame",
       "name": {
         "ko": "마작 툇마루",
         "en": "Mahjong Porch: Solitaire"
