@@ -81,10 +81,10 @@
     },
     {
       "id": "charmgame",
-      "package": "kr.co.lenasoft.charmgame",
+      "package": "kr.co.lenasoft.clinkcabinet",
       "name": {
-        "ko": "CharmGame",
-        "en": "CharmGame"
+        "ko": "달그랑 표본실",
+        "en": "Clink Cabinet"
       },
       "icon": "https://lenasoftgame.github.io/promo/charmgame.png",
       "rating": 12,
