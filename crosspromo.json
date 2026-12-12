@@ -4,7 +4,7 @@
   "games": [
     {
       "id": "brickgame",
-      "package": "com.lenasoft.brickcrumble",
+      "package": "kr.co.lenasoft.brickcrumble",
       "name": {
         "ko": "와르르 벽돌깨기",
         "en": "Brick Crumble"
@@ -15,7 +15,7 @@
     },
     {
       "id": "shurikengame",
-      "package": "com.lenasoft.shurikengame",
+      "package": "kr.co.lenasoft.shurikengame",
       "name": {
         "ko": "스와이프 표창 던지기",
         "en": "Swipe Shuriken"
@@ -26,7 +26,7 @@
     },
     {
       "id": "hangfall",
-      "package": "com.lenasoft.hangfall",
+      "package": "kr.co.lenasoft.hangfall",
       "name": {
         "ko": "행폴",
         "en": "Hangfall: Ball Roguelite"
@@ -70,7 +70,7 @@
     },
     {
       "id": "arrowgame",
-      "package": "com.lenasoft.arrowgame",
+      "package": "kr.co.lenasoft.arrowgame",
       "name": {
         "ko": "줄줄이",
         "en": "Arrow Tug: Tap Away Puzzle"
