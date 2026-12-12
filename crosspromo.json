@@ -26,7 +26,7 @@
     },
     {
       "id": "hangfall",
-      "package": "kr.co.lenasoft.hangfall",
+      "package": "kr.co.lenasoft.hangfallgame",
       "name": {
         "ko": "행폴",
         "en": "Hangfall: Ball Roguelite"
