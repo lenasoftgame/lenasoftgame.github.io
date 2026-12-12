@@ -29,7 +29,7 @@
       "package": "com.lenasoft.hangfall",
       "name": {
         "ko": "행폴",
-        "en": "HANGFALL"
+        "en": "Hangfall: Ball Roguelite"
       },
       "icon": "https://lenasoftgame.github.io/promo/hangfall.png",
       "rating": 3,
@@ -73,7 +73,7 @@
       "package": "com.lenasoft.arrowgame",
       "name": {
         "ko": "줄줄이",
-        "en": "Arrow Tug: Knot Puzzle"
+        "en": "Arrow Tug: Tap Away Puzzle"
       },
       "icon": "https://lenasoftgame.github.io/promo/arrowgame.png",
       "rating": 12,
