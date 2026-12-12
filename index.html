@@ -1,7 +1,317 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<style>body{font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#1b2430;background:#fff}h1{font-size:24px}a{color:#0b6e86}p.m{color:#5d6b77}</style><title>LenaSoft</title></head><body>
-<h1>LenaSoft</h1>
-<p>캐주얼 모바일 게임을 만듭니다. / We make casual mobile games.</p>
-<p><a href="privacy/">개인정보 처리방침 / Privacy Policy</a></p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LenaSoft — Casual Mobile Game Studio</title>
+<meta name="description" content="LenaSoft is a casual mobile game studio. See our games, contact us, and read our privacy policy and terms.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fff4e6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171029" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://lenasoftgame.github.io/">
+<link rel="alternate" hreflang="en" href="https://lenasoftgame.github.io/">
+<link rel="alternate" hreflang="ko" href="https://lenasoftgame.github.io/ko/">
+<link rel="alternate" hreflang="x-default" href="https://lenasoftgame.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LenaSoft — Casual Mobile Game Studio">
+<meta property="og:description" content="LenaSoft is a casual mobile game studio. See our games, contact us, and read our privacy policy and terms.">
+<meta property="og:url" content="https://lenasoftgame.github.io/">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+<script>(function(){try{if(/^ko/i.test(navigator.language||"")&&!/[?&]lang=en(&|$)/.test(location.search))location.replace("./ko/")}catch(e){}})();</script>
+<style>
+:root{color-scheme:light dark;
+--ink:#0d2b45;--ink2:#4b6478;--bg1:#ffffff;--bg2:#e6f6fd;--bg3:#fff3df;
+--plate1:#ffffff;--plate2:#f2f9fd;--plate-edge:#cfe3ef;
+--sky:#3bc7f4;--blue:#009ad9;--blue-deep:#0a6aa3;--orange:#fba619;--orange2:#f08800;--orange-deep:#b8640a;
+--lime:#c2d500;--lime-deep:#6f8a0c;--gray:#cccccf;
+--band1:#0a78bb;--band2:#0b4f86;--band-ink:#ffffff;
+--shadow:0 10px 24px rgba(10,80,130,.13),0 2px 0 rgba(10,80,130,.06)}
+@media (prefers-color-scheme:dark){:root{
+--ink:#eaf6ff;--ink2:#a9c1d3;--bg1:#081726;--bg2:#0c2338;--bg3:#1a2433;
+--plate1:#11304a;--plate2:#0d263c;--plate-edge:#1b4566;
+--band1:#07304f;--band2:#06213a;
+--shadow:0 12px 28px rgba(0,0,0,.45),0 2px 0 rgba(0,0,0,.3)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+font-size:16px;line-height:1.6;background:var(--bg1);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+html[lang=ko] body{word-break:keep-all;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;border-radius:8px;z-index:9}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:10px}
+
+/* ---- top bar */
+/* header sits on top of the hero sky; its height is --top-h */
+:root{--top-h:116px}
+@media (min-width:640px){:root{--top-h:148px}}
+.top{position:absolute;left:0;right:0;top:0;z-index:3}
+.top .wrap{display:flex;align-items:center;gap:12px;height:var(--top-h)}
+.brand{display:inline-block;text-decoration:none;line-height:0;border-radius:16px}
+/* CI final (ci/final): file 1000px wide, shown 172-220px; never recolored or reshaped */
+.ci{display:block;width:172px;height:auto}
+@media (min-width:640px){.ci{width:220px}}
+/* dark: the grey LENASOFT letters need a light plate; the artwork itself is untouched */
+@media (prefers-color-scheme:dark){.brand{background:#f4f9fd;padding:6px 10px;box-shadow:0 0 0 1px rgba(255,255,255,.25),0 8px 20px rgba(0,0,0,.45)}
+ .ci{width:156px}}
+@media (prefers-color-scheme:dark) and (min-width:640px){.ci{width:200px}}
+.nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+.nav a{text-decoration:none;font-weight:700;font-size:15px;padding:8px 12px;border-radius:999px;color:var(--ink2)}
+.nav a:hover{background:rgba(255,255,255,.55);color:var(--ink)}
+@media (prefers-color-scheme:dark){.nav a:hover{background:rgba(255,255,255,.08)}}
+.nav .lang{border:2px solid var(--plate-edge);color:var(--ink);background:var(--plate1);box-shadow:0 2px 0 var(--plate-edge)}
+.nav .hide-s{display:none}
+@media (min-width:640px){.nav .hide-s{display:inline-block}}
+
+/* ---- hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;
+background:radial-gradient(120% 80% at 85% 10%,var(--bg3) 0,transparent 55%),
+radial-gradient(90% 70% at 0% 100%,var(--bg2) 0,transparent 60%),linear-gradient(180deg,var(--bg1),var(--bg2));
+padding-top:var(--top-h)}
+.hero .wrap{display:grid;gap:28px;padding-top:8px;padding-bottom:84px}
+.confetti{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.confetti i{position:absolute;display:block;border-radius:50%;opacity:.9;
+box-shadow:inset -2px -3px 0 rgba(0,60,110,.12),inset 2px 3px 0 rgba(255,255,255,.55)}
+@media (prefers-color-scheme:dark){.confetti i{opacity:.55}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+color:var(--blue-deep);background:linear-gradient(180deg,#fff,#e9f7fe);padding:7px 14px 7px 10px;border-radius:999px;
+box-shadow:0 2px 0 #bfe3f4,0 6px 14px rgba(0,120,190,.12)}
+.eyebrow b{width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px rgba(194,213,0,.28)}
+@media (prefers-color-scheme:dark){.eyebrow{color:#bfeaff;background:linear-gradient(180deg,#14405f,#0f324d);box-shadow:0 2px 0 #051a2c,0 6px 14px rgba(0,0,0,.3)}}
+.wordmark{margin:16px 0 12px;font-weight:900;line-height:1.04;letter-spacing:-.03em;font-size:clamp(40px,11vw,64px);
+color:var(--blue);background:linear-gradient(180deg,#5fd3f7 0%,#22b2ea 40%,#0090d2 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+filter:drop-shadow(0 4px 0 #075f96) drop-shadow(0 12px 14px rgba(0,90,150,.22))}
+@media (prefers-color-scheme:dark){.wordmark{filter:drop-shadow(0 4px 0 #03466f) drop-shadow(0 14px 18px rgba(0,0,0,.5))}}
+.lead{font-size:clamp(17px,4.4vw,21px);line-height:1.55;color:var(--ink2);max-width:30em;margin:0 0 24px;font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{--b1:#ffb83a;--b2:var(--orange2);--bd:var(--orange-deep);display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+font-weight:800;font-size:17px;color:#fff;padding:13px 22px 14px;border-radius:16px;position:relative;
+background:linear-gradient(180deg,var(--b1),var(--b2));box-shadow:0 5px 0 var(--bd),0 12px 20px rgba(180,100,10,.22),inset 0 2px 0 rgba(255,255,255,.4);
+text-shadow:0 1px 0 rgba(120,60,0,.35);transition:transform .08s,box-shadow .08s}
+.btn::after{content:"";position:absolute;left:10px;right:10px;top:4px;height:40%;border-radius:12px 12px 20px 20px;background:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,0))}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--bd),0 4px 10px rgba(180,100,10,.2),inset 0 2px 0 rgba(255,255,255,.35)}
+.btn.alt{--b1:#fff;--b2:#eaf7fe;--bd:#b5d9ec;color:var(--blue-deep);text-shadow:none}
+@media (prefers-color-scheme:dark){.btn.alt{--b1:#174a6e;--b2:#103957;--bd:#05192a;color:#d6f1ff}}
+.btn svg{width:20px;height:20px}
+
+/* hero icon fan */
+.fan{position:relative;height:250px;max-width:420px;width:100%;margin:0 auto}
+.fan .t{position:absolute;width:118px;height:118px;border-radius:28px;overflow:hidden;background:var(--plate1);
+box-shadow:0 0 0 4px rgba(255,255,255,.9),0 14px 26px rgba(0,70,120,.25),0 4px 0 rgba(0,70,120,.10)}
+@media (prefers-color-scheme:dark){.fan .t{box-shadow:0 0 0 4px rgba(255,255,255,.14),0 16px 30px rgba(0,0,0,.55)}}
+.fan .t img{width:100%;height:100%;object-fit:cover}
+.fan .t:nth-child(1){left:50%;top:58px;margin-left:-70px;transform:rotate(-4deg);width:140px;height:140px;border-radius:33px;z-index:3}
+.fan .t:nth-child(2){left:4%;top:28px;transform:rotate(-14deg);z-index:2}
+.fan .t:nth-child(3){right:4%;top:22px;transform:rotate(12deg);z-index:2}
+.fan .t:nth-child(4){left:16%;top:150px;transform:rotate(8deg) scale(.78);z-index:1}
+.fan .t:nth-child(5){right:15%;top:152px;transform:rotate(-9deg) scale(.78);z-index:1}
+.fan .t:nth-child(n+6){display:none}
+.fan .spark{position:absolute;width:26px;height:26px;color:var(--orange);z-index:4}
+@media (min-width:880px){
+ .hero .wrap{grid-template-columns:1.05fr 1fr;align-items:center;padding-top:24px;padding-bottom:120px}
+ .fan{height:400px;max-width:500px}
+ .fan .t{width:150px;height:150px;border-radius:35px}
+ .fan .t:nth-child(1){width:186px;height:186px;border-radius:44px;margin-left:-93px;top:100px}
+ .fan .t:nth-child(2){top:40px}.fan .t:nth-child(3){top:30px}
+ .fan .t:nth-child(4){top:236px;left:8%}.fan .t:nth-child(5){top:240px;right:7%}
+}
+.wave{display:block;width:100%;height:46px;margin-top:-45px;position:relative;z-index:1}
+.wave path{fill:var(--band1)}
+
+/* ---- games band */
+.games{position:relative;color:var(--band-ink);background:
+radial-gradient(60% 50% at 10% 0%,rgba(59,199,244,.28),transparent 70%),
+radial-gradient(50% 40% at 100% 30%,rgba(59,199,244,.16),transparent 70%),
+linear-gradient(180deg,var(--band1),var(--band2));padding:28px 0 72px}
+.games::before{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;
+background-image:radial-gradient(#fff 1.2px,transparent 1.6px);background-size:22px 22px}
+.sechead{text-align:center;margin:0 auto 34px;position:relative}
+.ribbon{display:inline-block;position:relative;font-weight:900;font-size:clamp(22px,5.6vw,30px);letter-spacing:-.01em;color:#fff;
+padding:10px 30px 12px;margin:0;background:linear-gradient(180deg,#ffb83a,#f08800);border-radius:14px;
+box-shadow:0 5px 0 var(--orange-deep),0 14px 24px rgba(0,0,0,.25),inset 0 2px 0 rgba(255,255,255,.4);text-shadow:0 2px 0 rgba(130,65,0,.45)}
+.ribbon::before,.ribbon::after{content:"";position:absolute;top:14px;width:26px;height:100%;background:#c97409;z-index:-1;border-radius:4px}
+.ribbon::before{left:-16px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,40% 50%)}
+.ribbon::after{right:-16px;clip-path:polygon(0 0,100% 0,60% 50%,100% 100%,0 100%)}
+.kicker{display:block;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#9fe8ff;margin-bottom:12px}
+.note{margin:18px 0 0;font-size:14px;color:rgba(255,255,255,.75)}
+.grid{list-style:none;margin:0;padding:0;display:grid;gap:34px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:560px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:880px){.grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:44px 22px}}
+.card{position:relative;padding:0 10px 14px;text-align:center;border-radius:24px;margin-top:30px;
+background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.05));
+box-shadow:inset 0 1.5px 0 rgba(255,255,255,.22),inset 0 -3px 0 rgba(0,0,0,.18),0 10px 22px rgba(0,0,0,.22)}
+.card .ic{display:block;width:76%;max-width:132px;aspect-ratio:1;margin:-30px auto 12px;border-radius:24%;overflow:hidden;position:relative;
+background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.95),0 10px 18px rgba(0,0,0,.35)}
+.card .ic img{width:100%;height:100%;object-fit:cover}
+.card .ic::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,rgba(255,255,255,.28),rgba(255,255,255,0) 40%)}
+.card h3{margin:0 0 12px;font-size:15px;line-height:1.3;font-weight:800;min-height:2.6em;display:flex;align-items:center;justify-content:center;
+overflow-wrap:anywhere;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+.get,.soon{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:7px 14px 8px;border-radius:12px;font-weight:800;font-size:13px;text-decoration:none;white-space:nowrap}
+.get{color:#fff;background:linear-gradient(180deg,#a9c814,#6f9a0e);box-shadow:0 4px 0 #4a6608,inset 0 2px 0 rgba(255,255,255,.35);text-shadow:0 1px 0 rgba(0,0,0,.2)}
+.get:active{transform:translateY(3px);box-shadow:0 1px 0 #4a6608}
+.get svg{width:15px;height:15px}
+.card a.cover{position:absolute;inset:0;border-radius:inherit}
+.soon{color:#fff;background:rgba(0,30,60,.28);box-shadow:inset 0 2px 4px rgba(0,0,0,.25),0 1px 0 rgba(255,255,255,.12)}
+.soon::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 6px var(--orange)}
+
+/* ---- make */
+.make{padding:64px 0 24px;background:linear-gradient(180deg,var(--bg2),var(--bg1))}
+.make h2,.support h2{text-align:center;font-weight:900;font-size:clamp(26px,6vw,36px);letter-spacing:-.02em;margin:0 0 28px}
+.trio{display:grid;gap:16px}
+@media (min-width:760px){.trio{grid-template-columns:repeat(3,1fr);gap:22px}}
+.tile{display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:22px;
+background:linear-gradient(180deg,var(--plate1),var(--plate2));box-shadow:var(--shadow),inset 0 -3px 0 var(--plate-edge)}
+.tile .bubble{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;color:#fff;
+background:linear-gradient(180deg,var(--c1),var(--c2));box-shadow:0 4px 0 var(--c3),inset 0 2px 0 rgba(255,255,255,.35)}
+.tile .bubble svg{width:34px;height:34px;color:var(--c3)}
+.tile .bubble svg [fill="currentColor"]{fill:#fff}
+.tile .bubble svg [stroke="currentColor"]{stroke:var(--c3)}
+.tile h3{margin:2px 0 4px;font-size:18px;font-weight:800}
+.tile p{margin:0;color:var(--ink2);font-size:15px}
+.c-orange{--c1:#ffbd45;--c2:#f39200;--c3:#a95c06}
+.c-sky{--c1:#6ad6f8;--c2:#1fb2ea;--c3:#0a77ad}
+.c-blue{--c1:#2bb0ea;--c2:#0086c8;--c3:#055a8c}
+.c-lime{--c1:#c9dc2c;--c2:#8db511;--c3:#5a760a}
+.c-gray{--c1:#c9cdd3;--c2:#9aa1ab;--c3:#626a75}
+
+/* ---- support */
+.support{padding:48px 0 72px;background:var(--bg1)}
+.contact{position:relative;overflow:hidden;border-radius:28px;padding:28px 22px;text-align:center;color:#fff;
+background:radial-gradient(80% 120% at 100% 0%,rgba(251,166,25,.35),transparent 55%),linear-gradient(160deg,#3bc7f4,#009ad9 55%,#0a6aa3);
+box-shadow:0 6px 0 #075184,0 20px 34px rgba(0,90,150,.25),inset 0 2px 0 rgba(255,255,255,.3)}
+.contact .env{width:64px;height:64px;margin:0 auto 10px;color:#fff;filter:drop-shadow(0 4px 0 rgba(0,60,110,.35))}
+.contact .env svg [stroke="#fff"]{stroke:#009ad9}
+.contact p{margin:0 auto 6px;max-width:32em;font-size:16px;color:rgba(255,255,255,.92)}
+.contact .addr{display:block;font-weight:900;font-size:clamp(17px,4.6vw,28px);letter-spacing:-.01em;margin:8px 0 18px;overflow-wrap:anywhere;text-decoration:none;text-shadow:0 2px 0 rgba(0,60,110,.35)}
+
+.links{display:grid;gap:14px;margin-top:18px}
+@media (min-width:640px){.links{grid-template-columns:1fr 1fr}}
+.link{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:20px;text-decoration:none;
+background:linear-gradient(180deg,var(--plate1),var(--plate2));box-shadow:var(--shadow),inset 0 -3px 0 var(--plate-edge)}
+.link .bubble{flex:none;width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(180deg,var(--c1),var(--c2));box-shadow:0 3px 0 var(--c3),inset 0 2px 0 rgba(255,255,255,.35)}
+.link .bubble svg{width:28px;height:28px}
+.link .bubble svg [fill="currentColor"]{fill:#fff}
+.link .bubble svg [stroke="#fff"]{stroke:var(--c3)}
+.link .bubble svg [fill="#fff"]{fill:var(--c3)}
+.link b{display:block;font-size:17px;font-weight:800}
+.link span{display:block;font-size:14px;color:var(--ink2)}
+.link .arr{margin-left:auto;font-size:22px;color:var(--ink2);font-weight:900}
+
+/* ---- footer */
+.foot{background:#062a47;color:rgba(255,255,255,.8);padding:26px 0 30px;font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+.foot .co{font-weight:900;color:#fff;letter-spacing:.04em}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+.foot a{color:rgba(255,255,255,.9)}
+.foot small{display:block;width:100%;font-size:12px;color:rgba(255,255,255,.55)}
+@media (prefers-reduced-motion:no-preference){
+ .fan .t{animation:bob 6s ease-in-out infinite}
+ .fan .t:nth-child(2){animation-delay:-1.5s}.fan .t:nth-child(3){animation-delay:-3s}.fan .t:nth-child(4){animation-delay:-4.5s}.fan .t:nth-child(5){animation-delay:-2s}
+ @keyframes bob{50%{translate:0 -7px}}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#games">Games</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img class="ci" src="/img/lenasoft-ci.png" width="1000" height="555" alt="LenaSoft"></a>
+<nav class="nav"><a class="hide-s" href="#games">Games</a><a class="hide-s" href="#support">Support</a><a class="lang" href="ko/" hreflang="ko" lang="ko">Korean</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="confetti" aria-hidden="true"><i style="left:4%;top:46%;width:22px;height:22px;background:#c4e9fb"></i><i style="left:7%;top:50%;width:10px;height:10px;background:#cbdb2a"></i><i style="left:88%;top:14%;width:26px;height:26px;background:#5acbf5"></i><i style="left:93%;top:58%;width:14px;height:14px;background:#c4e9fb"></i><i style="left:3%;top:72%;width:18px;height:18px;background:#3bc7f4"></i><i style="left:64%;top:17%;width:12px;height:12px;background:#c4e9fb"></i><i style="left:60%;top:90%;width:16px;height:16px;background:#5acbf5"></i><i style="left:30%;top:92%;width:10px;height:10px;background:#cbdb2a"></i><i style="left:74%;top:42%;width:9px;height:9px;background:#fba619"></i></div><div class="wrap">
+<div>
+<span class="eyebrow"><b></b>Casual mobile game studio</span>
+<h1 class="wordmark">Casual games for phones</h1>
+<p class="lead">LenaSoft makes games that are easy to pick up, fun in a short break, and made for touch.</p>
+<div class="ctas"><a class="btn" href="#games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.8l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>See our games</a><a class="btn alt" href="#support">Contact us</a></div>
+</div>
+<div class="fan" id="fan" aria-hidden="true"><span class="t"><img src="https://lenasoftgame.github.io/promo/brickgame.png" alt=""></span><span class="t"><img src="https://lenasoftgame.github.io/promo/shurikengame.png" alt=""></span><span class="t"><img src="https://lenasoftgame.github.io/promo/hangfall.png" alt=""></span><span class="t"><img src="https://lenasoftgame.github.io/promo/arrowgame.png" alt=""></span><span class="t"><img src="https://lenasoftgame.github.io/promo/bellcourt.png" alt=""></span><svg class="spark" style="left:46%;top:18px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1l2.6 7.4L22 11l-7.4 2.6L12 21l-2.6-7.4L2 11l7.4-2.6z"/></svg><svg class="spark" style="right:2%;top:190px;width:18px;height:18px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1l2.6 7.4L22 11l-7.4 2.6L12 21l-2.6-7.4L2 11l7.4-2.6z"/></svg><svg class="spark" style="left:2%;top:200px;width:16px;height:16px;color:#20b39a" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1l2.6 7.4L22 11l-7.4 2.6L12 21l-2.6-7.4L2 11l7.4-2.6z"/></svg></div>
+</div></section>
+<svg class="wave" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26C160 6 300 2 480 18s320 30 520 14S1300 0 1440 16V46H0z"/></svg>
+
+<section class="games" id="games"><div class="wrap">
+<div class="sechead"><span class="kicker">Our games</span><h2 class="ribbon">Games by LenaSoft</h2></div>
+<ul class="grid" id="game-grid">
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/brickgame.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Brick Crumble</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/shurikengame.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Swipe Shuriken</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/hangfall.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Hangfall: Ball Roguelite</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/arrowgame.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Arrow Tug: Tap Away Puzzle</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/bellcourt.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Bell Court: Logic Puzzle</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/clipfall.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Clipfall: Ring Drop Puzzle</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/splashbolts.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Splash Bolts</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/cairnrow.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Cairn Row</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/fuserow.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Fuse Row</h3><span class="soon">Coming soon</span></li>
+<li class="card"><span class="ic"><img src="https://lenasoftgame.github.io/promo/mahjonggame.png" alt="" width="132" height="132" loading="lazy" decoding="async"></span><h3>Mahjong Porch: Solitaire</h3><span class="soon">Coming soon</span></li>
+</ul>
+<p class="note" style="text-align:center">Games marked Coming soon are still being made.</p>
+</div></section>
+
+<section class="make"><div class="wrap">
+<h2>How we make games</h2>
+<div class="trio"><div class="tile"><span class="bubble c-orange"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M15 12h18c7 0 12 6 13 14l1 7c.6 5-3 9-7 9-3 0-5-2-7-5l-1-2H16l-1 2c-2 3-4 5-7 5-4 0-7.6-4-7-9l1-7c1-8 6-14 13-14z"/><path fill="#fff" d="M12 21h4v-4h4v4h4v4h-4v4h-4v-4h-4z"/><circle cx="33" cy="20" r="2.6" fill="#fff"/><circle cx="38" cy="26" r="2.6" fill="#fff"/></svg></span><div><h3>Easy to pick up</h3><p>Simple rules and clear goals, so the first round makes sense right away.</p></div></div><div class="tile"><span class="bubble c-sky"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="19" fill="currentColor"/><rect x="19" y="2" width="10" height="5" rx="2" fill="currentColor"/><circle cx="24" cy="26" r="14" fill="#fff" opacity=".95"/><path d="M24 26V16" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M24 26l7 4" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span><div><h3>Short sessions</h3><p>Rounds that fit a coffee break or a bus ride, and pick up where you left off.</p></div></div><div class="tile"><span class="bubble c-lime"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="11" y="2" width="26" height="44" rx="7" fill="currentColor"/><rect x="15" y="8" width="18" height="30" rx="3" fill="#fff" opacity=".95"/><circle cx="24" cy="42" r="2" fill="#fff"/><path d="M20 26l4-8 4 8h-3v5h-2v-5z" fill="currentColor"/></svg></span><div><h3>Made for phones</h3><p>Built for touch and portrait screens from the very first sketch.</p></div></div></div>
+</div></section>
+
+<section class="support" id="support"><div class="wrap">
+<h2>Support</h2>
+<div class="contact">
+<div class="env"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="9" width="42" height="30" rx="6" fill="currentColor"/><path d="M6 13l18 14 18-14" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+<p>Questions about a game, a purchase or your data? Write to us.</p>
+<a class="addr" href="mailto:lenasoft.support@gmail.com">lenasoft.support<wbr>@gmail.com</a>
+<a class="btn" href="mailto:lenasoft.support@gmail.com">Email us</a>
+</div>
+<div class="links">
+<a class="link" href="/privacy/"><span class="bubble c-blue"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 3l18 7v12c0 11-8 20-18 23C14 42 6 33 6 22V10z"/><path d="M16 24l6 6 11-12" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Privacy Policy</b><span>What we collect and why</span></span><span class="arr" aria-hidden="true">&rsaquo;</span></a>
+<a class="link" href="/terms/"><span class="bubble c-orange"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M10 3h20l10 10v30a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/><path d="M30 3v10h10" fill="#fff" opacity=".45"/><path d="M14 22h20M14 29h20M14 36h13" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg></span><span><b>Terms of Service</b><span>The rules for using our games</span></span><span class="arr" aria-hidden="true">&rsaquo;</span></a>
+</div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+<span class="co">&copy; 2026 LENASOFT</span>
+<nav><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:lenasoft.support@gmail.com">lenasoft.support@gmail.com</a><a href="ko/" hreflang="ko" lang="ko">Korean</a></nav>
+<small>All rights reserved. Google Play is a trademark of Google LLC.</small>
+</div></footer>
+<script>
+(function(){
+var L=document.documentElement.lang==="ko"?"ko":"en";
+var T={en:{play:"Google Play",aria:" on Google Play",soon:"Coming soon"},ko:{play:"Google Play",aria:" - Google Play\uC5D0\uC11C\u0020\uBCF4\uAE30",soon:"\uCD9C\uC2DC\u0020\uC608\uC815"}}[L];
+var PLAY="https://play.google.com/store/apps/details?id=";
+var grid=document.getElementById("game-grid"),fan=document.getElementById("fan");
+if(!grid||!window.fetch)return;
+function el(t,c){var e=document.createElement(t);if(c)e.className=c;return e}
+function card(g){
+ var name=(g.name&&(g.name[L]||g.name.en))||g.id||"";
+ var li=el("li","card"),ic=el("span","ic"),im=el("img");
+ im.src=g.icon;im.alt="";im.width=132;im.height=132;im.loading="lazy";im.decoding="async";
+ im.onerror=function(){li.remove()};
+ ic.appendChild(im);li.appendChild(ic);
+ var h=el("h3");h.textContent=name;li.appendChild(h);
+ if(g.live===true&&g.package){
+  var a=el("a","get");a.href=PLAY+encodeURIComponent(g.package);a.rel="noopener";a.target="_blank";
+  a.setAttribute("aria-label",name+T.aria);
+  a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.8l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>';
+  a.appendChild(document.createTextNode(T.play));li.appendChild(a);
+ }else{var s=el("span","soon");s.textContent=T.soon;li.appendChild(s)}
+ return li;
+}
+fetch("/crosspromo.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+ var gs=(d&&d.games||[]).filter(function(g){return g&&typeof g.icon==="string"&&g.icon});
+ if(!gs.length)return;
+ gs.sort(function(a,b){return (b.live===true)-(a.live===true)});
+ var f=document.createDocumentFragment();gs.forEach(function(g){f.appendChild(card(g))});
+ grid.textContent="";grid.appendChild(f);
+ if(fan){var tiles=fan.querySelectorAll(".t");for(var i=0;i<tiles.length;i++)tiles[i].remove();
+  var sp=fan.firstChild,q=gs.slice(),slots=[];
+  function next(k){var g=q.shift();if(!g)return;var t=el("span","t"),im=el("img");im.alt="";
+   im.onload=function(){slots[k]=t;for(var j=0;j<5;j++)if(slots[j])fan.insertBefore(slots[j],sp)};
+   im.onerror=function(){next(k)};t.appendChild(im);im.src=g.icon}
+  for(var k=0;k<5;k++)next(k)}
+}).catch(function(){});
+})();
+</script>
+</body>
+</html>
