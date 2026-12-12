@@ -125,10 +125,10 @@
     },
     {
       "id": "cairnrow",
-      "package": "kr.co.lenasoft.cairnrow",
+      "package": "kr.co.lenasoft.pebblerow",
       "name": {
         "ko": "돌탑",
-        "en": "Cairn Row"
+        "en": "Pebble Row"
       },
       "icon": "https://lenasoftgame.github.io/promo/cairnrow.png",
       "rating": 12,
