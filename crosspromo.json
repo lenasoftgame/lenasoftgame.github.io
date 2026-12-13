@@ -59,7 +59,7 @@
     },
     {
       "id": "dancecue",
-      "package": "com.amebaplatform.dancecue",
+      "package": "kr.co.lenasoft.dancecue",
       "name": {
         "ko": "댄스큐",
         "en": "Dance Cue"
