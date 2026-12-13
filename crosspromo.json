@@ -37,7 +37,7 @@
     },
     {
       "id": "rollingspirits",
-      "package": "kr.co.lenasoft.rollingspirits",
+      "package": "com.amebaplatform.rollingspirits",
       "name": {
         "ko": "Rolling Spirits",
         "en": "Rolling Spirits"
