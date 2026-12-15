@@ -48,7 +48,7 @@
     },
     {
       "id": "beyondthedoor",
-      "package": "kr.co.lenasoft.beyondthedoor",
+      "package": "com.amebaplatform.beyondthedoor",
       "name": {
         "ko": "문 너머",
         "en": "Beyond the Door"
