@@ -1,6 +1,7 @@
 {
   "ver": 3,
   "updated": "2026-12-12",
+  "rating_note": "rating = 콘텐츠 등급(IARC 나이 3 · 7 · 12 · 16 · 18). 지금 값은 모두 잠정(대부분 12, Rolling Spirits 16, HANGFALL 3 — 처리방침 초안의 예상 등급) — 등급 설문을 마치면 실제 값으로 고친다. 자기보다 rating이 높은 게임은 숨긴다.",
   "games": [
     {
       "id": "brickgame",
@@ -9,9 +10,9 @@
         "ko": "와르르 벽돌깨기",
         "en": "Brick Crumble"
       },
-      "icon": "https://lenasoftgame.github.io/promo/brickgame.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/brickgame.png"
     },
     {
       "id": "shurikengame",
@@ -20,9 +21,9 @@
         "ko": "스와이프 표창 던지기",
         "en": "Swipe Shuriken"
       },
-      "icon": "https://lenasoftgame.github.io/promo/shurikengame.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/shurikengame.png"
     },
     {
       "id": "hangfall",
@@ -31,42 +32,9 @@
         "ko": "행폴",
         "en": "Hangfall: Ball Roguelite"
       },
-      "icon": "https://lenasoftgame.github.io/promo/hangfall.png",
+      "live": false,
       "rating": 3,
-      "live": false
-    },
-    {
-      "id": "rollingspirits",
-      "package": "com.amebaplatform.rollingspirits",
-      "name": {
-        "ko": "Rolling Spirits",
-        "en": "Rolling Spirits"
-      },
-      "icon": "https://lenasoftgame.github.io/promo/rollingspirits.png",
-      "rating": 16,
-      "live": false
-    },
-    {
-      "id": "beyondthedoor",
-      "package": "com.amebaplatform.beyondthedoor",
-      "name": {
-        "ko": "문 너머",
-        "en": "Beyond the Door"
-      },
-      "icon": "https://lenasoftgame.github.io/promo/beyondthedoor.png",
-      "rating": 12,
-      "live": false
-    },
-    {
-      "id": "dancecue",
-      "package": "com.amebaplatform.dancecue",
-      "name": {
-        "ko": "댄스큐",
-        "en": "Dance Cue"
-      },
-      "icon": "https://lenasoftgame.github.io/promo/dancecue.png",
-      "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/hangfall.png"
     },
     {
       "id": "arrowgame",
@@ -75,9 +43,9 @@
         "ko": "줄줄이",
         "en": "Arrow Tug: Tap Away Puzzle"
       },
-      "icon": "https://lenasoftgame.github.io/promo/arrowgame.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/arrowgame.png"
     },
     {
       "id": "charmgame",
@@ -86,9 +54,9 @@
         "ko": "달그랑 표본실",
         "en": "Clink Cabinet"
       },
-      "icon": "https://lenasoftgame.github.io/promo/charmgame.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/charmgame.png"
     },
     {
       "id": "bellcourt",
@@ -97,9 +65,9 @@
         "ko": "종소리 마당",
         "en": "Bell Court: Logic Puzzle"
       },
-      "icon": "https://lenasoftgame.github.io/promo/bellcourt.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/bellcourt.png"
     },
     {
       "id": "clipfall",
@@ -108,9 +76,9 @@
         "ko": "딸깍 클립",
         "en": "Clipfall: Ring Drop Puzzle"
       },
-      "icon": "https://lenasoftgame.github.io/promo/clipfall.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/clipfall.png"
     },
     {
       "id": "splashbolts",
@@ -119,9 +87,9 @@
         "ko": "풍덩 볼트",
         "en": "Splash Bolts"
       },
-      "icon": "https://lenasoftgame.github.io/promo/splashbolts.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/splashbolts.png"
     },
     {
       "id": "cairnrow",
@@ -130,9 +98,9 @@
         "ko": "돌탑",
         "en": "Pebble Row"
       },
-      "icon": "https://lenasoftgame.github.io/promo/cairnrow.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/cairnrow.png"
     },
     {
       "id": "fuserow",
@@ -141,9 +109,9 @@
         "ko": "Fuse Row",
         "en": "Fuse Row"
       },
-      "icon": "https://lenasoftgame.github.io/promo/fuserow.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/fuserow.png"
     },
     {
       "id": "mahjonggame",
@@ -152,9 +120,9 @@
         "ko": "마작 툇마루",
         "en": "Mahjong Porch: Solitaire"
       },
-      "icon": "https://lenasoftgame.github.io/promo/mahjonggame.png",
+      "live": false,
       "rating": 12,
-      "live": false
+      "icon": "https://lenasoftgame.github.io/promo/mahjonggame.png"
     }
   ]
 }
